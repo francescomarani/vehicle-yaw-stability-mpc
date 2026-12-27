@@ -1,4 +1,4 @@
-# Keeping a car stable at 100 km/h
+# MPC for Vehicle Yaw Stability
 
 <p align="center">
   <img src="media/top_view.gif" alt="Top view of the same swerve at 100 km/h: the car without control spins, the car with MPC recovers and drives on straight" width="800">
