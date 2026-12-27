@@ -50,7 +50,7 @@ The plots for 60 km/h and all the numbers are in [`results/`](results/).
 
 ## My contribution
 
-I worked out how to approach the problem and wrote most of the code: the MPC formulation, the other controllers and the simulations that compare them. We were a team of five.
+I designed the control approach and developed the MPC formulation, the other controllers and the simulations that compare them. We were a team of five.
 
 ## Repository structure
 
